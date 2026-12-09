@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+.taste-skill/
+# audit documents and original assets stay local, never in the repo
+docs/
+*.log
+.env*
+.vercel
+.qa/
+scripts/qa/

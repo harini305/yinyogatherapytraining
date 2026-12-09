@@ -1,0 +1,7 @@
+# Only the app source and public assets are deployed
+docs/
+scripts/
+.qa/
+.taste-skill/
+*.md
+!README.md
